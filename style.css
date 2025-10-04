@@ -1,0 +1,60 @@
+h1, h2{
+    text-align: center;
+}
+
+nav ul {
+   list-style-type: none;
+   margin: auto;
+   padding: 0;
+   overflow: hidden;
+}
+
+img {
+    margin-left: 650px;
+    height: 260px;
+    width: 200px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.para, #skill, #explist, li {
+    text-align: center;
+}
+
+#summary {
+    word-wrap: break-word;
+}
+
+.bottom {
+    margin-top: 20px;
+    text-align: center;
+    margin-left: 100px;
+}
+
+#xp, #skill {
+    list-style-position: inside;
+}
+
+#skill {
+    font-family: "Helvetica", serif;
+}
+
+.top li, .bottom div {
+   float: left;
+}
+
+.top li a, .bottom div {
+   display: block;
+   color: black;
+   text-align: center;
+   padding: 14px 16px;
+   text-decoration: none;
+   font-size: 20px;
+   margin-left: 200px;
+   font-family: "Helvetica", serif;
+   color: darkgreen;
+}
+
+li a:hover {
+   background-color: lavender;
+}
